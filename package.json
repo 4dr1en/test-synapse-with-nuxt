@@ -1,0 +1,21 @@
+{
+  "name": "test-synapse-with-nuxt",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@cnamts/synapse": "^1.2.2",
+    "@mdi/js": "^7.4.47",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3",
+    "vuetify": "^3.12.2",
+    "vuetify-nuxt-module": "1.0.0-rc.7"
+  }
+}
