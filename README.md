@@ -1,6 +1,5 @@
-# Nuxt Minimal Starter
+# Nuxt Minimal Starter with @cnamts/synapse
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
 ## Setup
 
